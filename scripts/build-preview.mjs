@@ -79,7 +79,7 @@ const hero = `
             <a class="resource-link is-primary" href="https://arxiv.org/pdf/2610.40191" target="_blank" rel="noopener noreferrer">${resourceIcon('paper')}<span>Paper</span></a>
             <a class="resource-link" href="https://github.com/agentic-videogen/awesome-agentic-videogen" target="_blank" rel="noopener noreferrer">${resourceIcon('github')}<span>GitHub</span></a>
             <a class="resource-link" href="#citation">${resourceIcon('cite')}<span>Cite</span></a>
-            <span class="resource-link is-pending" role="link" aria-disabled="true" aria-label="HF Paper, coming soon" title="Hugging Face paper link coming soon">${resourceIcon('hf')}<span>HF Paper</span><small>Soon</small></span>
+            <a class="resource-link" href="https://huggingface.co/papers/2610.40191" target="_blank" rel="noopener noreferrer">${resourceIcon('hf')}<span>HF Paper</span></a>
             <a class="resource-link" href="#library">${resourceIcon('reading')}<span>Reading List</span></a>
             <a class="resource-link" href="mailto:lfanar@connect.ust.hk">${resourceIcon('contact')}<span>Contact</span></a>
           </nav>

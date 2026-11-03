@@ -134,9 +134,9 @@ const surveyBadgeLinks=[
   '[![Project Page](https://img.shields.io/badge/Project-Page-5F38FF)](https://agentic-videogen.github.io/)',
   '[![arXiv Paper](https://img.shields.io/badge/arXiv-Paper-b31b1b?logo=arxiv&logoColor=white)](https://arxiv.org/abs/2610.40191)',
   '[![GitHub Contribute](https://img.shields.io/badge/GitHub-Contribute-181717?logo=github&logoColor=white)](https://github.com/agentic-videogen/awesome-agentic-videogen/issues/new?template=add-resource.yml)',
-  '[![Hugging Face](https://img.shields.io/badge/Hugging%20Face-Paper-FFD21E?logo=huggingface&logoColor=FFD21E)](https://arxiv.org/abs/2610.40191)'
+  '[![Hugging Face](https://img.shields.io/badge/Hugging%20Face-Paper-FFD21E?logo=huggingface&logoColor=FFD21E)](https://huggingface.co/papers/2610.40191)'
 ];
-assert(surveyHeader.includes(surveyBadgeLinks.join(' ')),'Missing, reordered or incorrect survey link badges; Hugging Face temporarily targets arXiv');
+assert(surveyHeader.includes(surveyBadgeLinks.join(' ')),'Missing, reordered or incorrect survey link badges');
 assert.equal((surveyHeader.match(/\[!\[/g)||[]).length,4,'The survey header must have four badges');
 assert(!surveyHeader.includes('[Website]('),'Old plain-text header links remain');
 assert(readme.includes('- **2026-10-30:** Our survey is now available on [arXiv](https://arxiv.org/abs/2610.40191).'),'Missing arXiv release news');
